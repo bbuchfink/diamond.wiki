@@ -8,4 +8,6 @@ tar xzf diamond-linux64.tar.gz
 ./diamond makedb --in reference.fasta -d reference
 # running a search in blastp mode
 ./diamond blastp -d reference -q queries.fasta -o matches.tsv
+# running a search in blastx mode
+./diamond blastx -d reference -q reads.fasta -o matches.tsv
 ```
