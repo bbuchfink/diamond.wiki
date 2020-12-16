@@ -11,3 +11,19 @@ tar xzf diamond-linux64.tar.gz
 # running a search in blastx mode
 ./diamond blastx -d reference -q reads.fasta -o matches.tsv
 ```
+
+Some important points to consider:
+
+- **Repeat masking is applied to the query and reference
+  sequences by default**. To disable it, use `--masking 0`.
+- **DIAMOND is optimized for large input files of >1 million proteins.**
+  Naturally the tool can be used for smaller files as well, but the
+  algorithm will not reach its full efficiency.
+- The program may use quite a lot of memory and also temporary
+  disk space. Should the program fail due to running out of either
+  one, you need to set a lower value for the
+  [block size parameter](https://github.com/bbuchfink/diamond/wiki/3.-Command-line-options#memory--performance-options)
+  `-b`.
+- You can adjust the sensitivity using the options `--mid-sensitive`,
+  `--sensitive`, `--more-sensitive`, `--very-sensitive` and
+  `--ultra-sensitive`.
