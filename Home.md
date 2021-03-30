@@ -11,7 +11,7 @@ tar xzf diamond-linux64.tar.gz
 # running a search in blastx mode
 ./diamond blastx -d reference -q reads.fasta -o matches.tsv
 # downloading and using a BLAST database
-update_blastdb --decompress --blastdb_version 5 swissprot
+update_blastdb.pl --decompress --blastdb_version 5 swissprot
 ./diamond blastp -d swissprot -q queries.fasta -o matches.tsv
 ```
 
