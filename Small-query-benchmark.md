@@ -11,4 +11,4 @@ The parameters for the runs were: `-c1 --algo 1 -g300`
 
 The `--algo 1` option selects the query-indexed algorithm to improve performance for small query files. The program will usually auto-detect if this option should be used, so it can be omitted from the command line.
 
-The global ranking `-g` option sets the number of targets for which extensions will be computed for each query, and is a heuristic that is useful when only a small number of best hits per query are required. Depending on the desired reporting accuracy, this number should be increased, or the option may be omitted to produce the more conservative default behaviour.
+The global ranking `-g` option sets the number of targets for which extensions will be computed for each query, and is a heuristic that is useful when only a small number of best hits per query are required. Depending on the desired reporting accuracy, this number should be increased, or the option may be omitted to maintain the more conservative default behaviour.
