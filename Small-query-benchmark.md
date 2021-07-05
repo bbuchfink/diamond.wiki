@@ -5,7 +5,9 @@ This benchmark shows runtimes of Diamond v2.0.10 and BLAST of searching the E. c
 <img src="https://github.com/bbuchfink/diamond/wiki/small_query_1.png" height="700" alt="Runtimes E. coli vs. NR">
 <img src="https://github.com/bbuchfink/diamond/wiki/small_query_2.png" height="700" alt="Runtimes A. thaliana vs. NR">
 
-The benchmark was run using a database in BLAST format, which can be expected to be more efficient in particular for small query files, since it takes advantage of memory mapped files to cache the database in memory. Note that several "warmup" runs may be necessary to make the system fully cache a database in memory.
+Runtimes for BLAST are estimates based on a sample.
+
+The benchmark was run using diamond with a database in BLAST format, which can be expected to be more efficient in particular for small query files, since it takes advantage of memory mapped files to cache the database in memory. Note that several "warmup" runs may be necessary to make the system fully cache a database in memory.
 
 The parameters for the runs were: `-c1 --algo 1 -g300`
 
