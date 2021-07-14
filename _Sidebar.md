@@ -3,7 +3,8 @@
 * [Installation](https://github.com/bbuchfink/diamond/wiki/2.-Installation)
 * [Command line options](https://github.com/bbuchfink/diamond/wiki/3.-Command-line-options)
 * [Support & FAQ](https://github.com/bbuchfink/diamond/wiki/4.-Support-&-FAQ)
-* [Advanced topics](https://github.com/bbuchfink/diamond/wiki/5.-Advanced-topics)
-* [Distributed computing](https://github.com/bbuchfink/diamond/wiki/6.-Distributed-computing)
+* Advanced topics
+  * [Distributed computing](https://github.com/bbuchfink/diamond/wiki/6.-Distributed-computing)
+  * [Miscellaneous](https://github.com/bbuchfink/diamond/wiki/5.-Advanced-topics)
 * [Benchmarks](https://github.com/bbuchfink/diamond/wiki/Benchmarks)
   * [Small query](https://github.com/bbuchfink/diamond/wiki/Small-query-benchmark)
