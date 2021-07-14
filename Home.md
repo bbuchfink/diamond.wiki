@@ -28,6 +28,6 @@ Some important points to consider:
   one, you need to set a lower value for the
   [block size parameter](https://github.com/bbuchfink/diamond/wiki/3.-Command-line-options#memory--performance-options)
   `-b`.
-- The sensitivity can be adjusted using the options `--mid-sensitive`,
+- The sensitivity can be adjusted using the options `--fast`, `--mid-sensitive`,
   `--sensitive`, `--more-sensitive`, `--very-sensitive` and
   `--ultra-sensitive`.
