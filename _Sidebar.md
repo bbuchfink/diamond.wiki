@@ -3,6 +3,7 @@
 * [Installation](https://github.com/bbuchfink/diamond/wiki/2.-Installation)
 * [Command line options](https://github.com/bbuchfink/diamond/wiki/3.-Command-line-options)
   * [Advanced options](https://github.com/bbuchfink/diamond/wiki/Advanced-options)
+* [Clustering](https://github.com/bbuchfink/diamond/wiki/Clustering)
 * [Support & FAQ](https://github.com/bbuchfink/diamond/wiki/4.-Support-&-FAQ)
 * Advanced topics
   * [Distributed computing](https://github.com/bbuchfink/diamond/wiki/6.-Distributed-computing)
