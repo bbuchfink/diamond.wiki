@@ -48,7 +48,7 @@ Cluster an input database of protein sequences.
   
 - `--cluster-steps`
   Set the sequence of clustering rounds for cascaded clustering as a space-separated list. Permitted
-  keyword are the sensitivity switches of the alignment workflow (e.g. `sensitive`). When missing,
+  keywords are the sensitivity switches of the alignment workflow (e.g. `sensitive`). When missing,
   this parameter is automatically chosen based on the `--approx-id` parameter.
   
 # `realign` workflow
