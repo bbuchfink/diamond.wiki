@@ -18,3 +18,11 @@ To set up a multi-node run we use the `--mp-init` option once on a head node:
 We use `-k1000` to limit the output to a reasonable size, but other values can be used here. The `$PTMP` variable needs to point to a directory accessible by all compute nodes. Once initialized, we can run the actual alignment within our submit script or similar:
 
     diamond blastp -q reps.faa -d reps -o out -f 6 qseqid sseqid corrected_bitscore --approx-id 30 --query-cover 90 -k1000 -c1 --fast --multiprocessing --parallel-tmpdir $PTMP
+
+The call above should be executed in a parallel way on many compute nodes. When finished, we compute the actual clustering based on the alignment output:
+
+    cat out_* > out.tsv
+    samtools faidx reps.faa
+    diamond greedy-vertex-cover --edges out.tsv -d reps.faa.fai --edge-format triplet -o clusters_round_2.tsv
+
+The resulting representative sequences of this clustering can then be subjected to another round of all-vs-all alignment and clustering. To compute a deeper clustering, it is recommended to chain multiple rounds with increasing sensitivity, e.g. `--fast`, *default*, `--sensitive`, `--very-sensitive`. 
