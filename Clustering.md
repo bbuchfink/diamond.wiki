@@ -112,8 +112,11 @@ Compute greedy vertex cover clustering based on alignment input.
 
 - `--centroid-out`
   Output file for representative list.
+
+- `--out/-o`
+  The output clustering as a 2-column TSV format. This file does *not* group clusters together.
   
-These parameters of the `cluster` workflow apply accordingly: `--out/-o`, `--header`, `--member-cover`.
+These parameters of the `cluster` workflow apply accordingly: `--header`, `--member-cover`.
 
 # Alignment options
 
