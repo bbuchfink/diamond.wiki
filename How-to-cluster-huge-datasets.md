@@ -9,3 +9,12 @@ The `linclust` workflow is highly efficient and can process input files of sever
 When clustering deeper and more sensitively, the representatives from the first run should be subjected to a further round of all-vs-all alignment. To get a FASTA file of the representatives, a third party tool like `seqtk` can be used:
 
     seqtk subseq input.faa <(cut -f1 clusters.tsv | uniq) > reps.faa
+    diamond makedb --in reps.faa -d reps
+
+To set up a multi-node run we use the `--mp-init` option once on a head node:
+
+    diamond blastp -q reps.faa -d reps -o out -f 6 qseqid sseqid corrected_bitscore --approx-id 30 --query-cover 90 -k1000 -c1 --fast --multiprocessing --mp-init --parallel-tmpdir $PTMP
+
+We use `-k1000` to limit the output to a reasonable size, but other values can be used here. The `$PTMP` variable needs to point to a directory accessible by all compute nodes. Once initialized, we can run the actual alignment within our submit script or similar:
+
+    diamond blastp -q reps.faa -d reps -o out -f 6 qseqid sseqid corrected_bitscore --approx-id 30 --query-cover 90 -k1000 -c1 --fast --multiprocessing --parallel-tmpdir $PTMP
