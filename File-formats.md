@@ -18,9 +18,9 @@ From DIAMOND to Parquet:
 
     diamond PARAMETERS | duckdb -c "COPY(select * from read_csv_auto('/dev/stdin', delim='\t', header=true, parallel=true)) TO 'output.parquet' WITH (FORMAT 'PARQUET')"
 
-From TSV to DuckDB Database:
+From TSV to DuckDB database:
 
-    /Path/To/duckdb [Database name] -c "create table [Name of the table] as select * from read_csv_auto('/Path/To/TSV_FILE', types = [VARCHAR, VARCHAR, DOUBLE, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, DOUBLE, DOUBLE], names = [‘qseqid’, ’sseqid’, ‘pident’, ‘length’, ‘mismatch’, ‘gapopen’, ‘qstart’, ‘qend’, ‘sstart’, ‘send’, ‘evalue’, ‘bitscore’])"
+    duckdb DATABASE_NAME -c "create table alignments as select * from read_csv_auto('input.tsv', delim='\t', header=true, parallel=true)"
 
 
 From DIAMOND to DuckDB Database:
