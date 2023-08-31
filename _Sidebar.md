@@ -7,6 +7,7 @@
   * [How to cluster huge datasets](https://github.com/bbuchfink/diamond/wiki/How-to-cluster-huge-datasets)
 * [Support & FAQ](https://github.com/bbuchfink/diamond/wiki/4.-Support-&-FAQ)
 * Advanced topics
+  * [File formats](https://github.com/bbuchfink/diamond/wiki/File-formats)
   * [Distributed computing](https://github.com/bbuchfink/diamond/wiki/6.-Distributed-computing)
   * [Miscellaneous](https://github.com/bbuchfink/diamond/wiki/5.-Advanced-topics)
 * [Benchmarks](https://github.com/bbuchfink/diamond/wiki/Benchmarks)
