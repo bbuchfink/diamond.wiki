@@ -11,7 +11,7 @@ tabular output format should be used with header lines (option `--header simple`
 
 From TSV to Parquet:
 
-    duckdb -c "COPY(select * from read_csv_auto('/Path/To/TSV_FILE', types = [VARCHAR, VARCHAR, DOUBLE, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, DOUBLE, DOUBLE], names = [‘qseqid’, ’sseqid’, ‘pident’, ‘length’, ‘mismatch’, ‘gapopen’, ‘qstart’, ‘qend’, ‘sstart’, ‘send’, ‘evalue’, ‘bitscore’])) TO 'diamond_duckdb.parquet' WITH (FORMAT 'PARQUET')"
+    duckdb -c "COPY(select * from read_csv_auto('input.tsv', delim='\t', header=true, parallel=true)) TO 'output.parquet' WITH (FORMAT 'PARQUET')"
 
 From DIAMOND to Parquet:
 
