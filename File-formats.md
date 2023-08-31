@@ -7,7 +7,8 @@ database system.
 The DuckDB [Command Line Interface](https://duckdb.org/docs/api/cli.html) can be used to convert
 DIAMOND tabular output format into Parquet or the DuckDB format, either using an intermediate
 TSV file or directly piping the output of DIAMOND into DuckDB. For this purpose, the DIAMOND
-tabular output format should be used with header lines (option `--header simple`).
+tabular output format should be used with header lines (option `--header simple`), and without
+specifying an output file when using a pipe.
 
 From TSV to Parquet:
 
@@ -15,7 +16,7 @@ From TSV to Parquet:
 
 From DIAMOND to Parquet:
 
-    /Path/To/diamond [DIAMOND Mode] --db [Database] --query [Query] --outfmt 6 | /Path/To/duckdb -c "COPY(select * from read_csv_auto('/dev/stdin', types = [VARCHAR, VARCHAR, DOUBLE, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, DOUBLE, DOUBLE], names = [‘qseqid’, ’sseqid’, ‘pident’, ‘length’, ‘mismatch’, ‘gapopen’, ‘qstart’, ‘qend’, ‘sstart’, ‘send’, ‘evalue’, ‘bitscore’])) TO 'diamond_duckdb.parquet' WITH (FORMAT 'PARQUET')"
+    diamond PARAMETERS | duckdb -c "COPY(select * from read_csv_auto('/dev/stdin', delim='\t', header=true, parallel=true)) TO 'output.parquet' WITH (FORMAT 'PARQUET')"
 
 From TSV to DuckDB Database:
 
