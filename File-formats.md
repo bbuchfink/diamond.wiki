@@ -12,41 +12,25 @@ specifying an output file when using a pipe.
 
 From TSV to Parquet:
 
-    duckdb -c "COPY(select * from read_csv_auto('input.tsv', delim='\t', header=true, parallel=true)) TO 'output.parquet' WITH (FORMAT 'PARQUET')"
+    duckdb -c "SET memory_limit='16GB'; SET threads=16; COPY(select * from read_csv_auto('input.tsv', delim='\t', header=true, parallel=true)) TO 'output.parquet' WITH (FORMAT 'PARQUET')"
 
 From DIAMOND to Parquet:
 
-    diamond PARAMETERS | duckdb -c "COPY(select * from read_csv_auto('/dev/stdin', delim='\t', header=true, parallel=true)) TO 'output.parquet' WITH (FORMAT 'PARQUET')"
+    diamond PARAMETERS | duckdb -c "SET memory_limit='16GB'; SET threads=16; COPY(select * from read_csv_auto('/dev/stdin', delim='\t', header=true, parallel=true)) TO 'output.parquet' WITH (FORMAT 'PARQUET')"
 
 From TSV to DuckDB database:
 
-    duckdb DATABASE_NAME -c "create table alignments as select * from read_csv_auto('input.tsv', delim='\t', header=true, parallel=true)"
-
+    duckdb DATABASE_NAME -c "SET memory_limit='16GB'; SET threads=16; create table alignments as select * from read_csv_auto('input.tsv', delim='\t', header=true, parallel=true)"
 
 From DIAMOND to DuckDB Database:
 
-    /Path/To/diamond  [DIAMOND Mode] --db [Database] --query [Query] --outfmt 6  | /Path/To/duckdb [Database name] -c "create table [Name of the table] as select * from read_csv_auto('/dev/stdin', types = [VARCHAR, VARCHAR, DOUBLE, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, DOUBLE, DOUBLE], names = [‘qseqid’, ’sseqid’, ‘pident’, ‘length’, ‘mismatch’, ‘gapopen’, ‘qstart’, ‘qend’, ‘sstart’, ‘send’, ‘evalue’, ‘bitscore’])"
+    diamond PARAMETERS | duckdb DATABASE_NAME -c "SET memory_limit='16GB'; SET threads=16; create table alignments as select * from read_csv_auto('/dev/stdin', delim='\t', header=true, parallel=true)"
 
-The Output can than be examined from DuckDB CLI Tool and is saved to the DuckDB Database.  
-Following the "--outfmt 6" option, additional output options can be specified.  
-Then the types in the DuckDB table must be changed accordingly to those output options, to assure the right datatype of the output columns,  
-as well as the names of the columns.  
-
-Memory limit:
-The memory that DuckDB uses can be limited by adding the "SET memory_limit = '1GB'" option.
-It might be necessary to change the number of threads that DuckDB uses.
-Be aware that DuckDB might exceed this memory by a small amount.
-
-From TSV to Parquet with limited memory:
-
-    /Path/To/duckdb -c "SET memory_limit = [LIMIT];SET threads=[NUMBER OF THREADS]; SET NCOPY(select * from read_csv_auto('/Path/To/TSV_FILE', types = [VARCHAR, VARCHAR, DOUBLE, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, DOUBLE, DOUBLE], names = [‘qseqid’, ’sseqid’, ‘pident’, ‘length’, ‘mismatch’, ‘gapopen’, ‘qstart’, ‘qend’, ‘sstart’, ‘send’, ‘evalue’, ‘bitscore’])) TO 'diamond_duckdb.parquet' WITH (FORMAT 'PARQUET')"
-FROM DIAMOND to Parquet with limited memory:
-
-    /Path/To/diamond [DIAMOND Mode] --db [Database] --query [Query] --outfmt 6 | /Path/To/duckdb -c "SET memory_limit = [LIMIT];SET threads=[NUMBER OF THREADS];COPY(select * from read_csv_auto('/dev/stdin', types = [VARCHAR, VARCHAR, DOUBLE, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, HUGEINT, DOUBLE, DOUBLE], names = [‘qseqid’, ’sseqid’, ‘pident’, ‘length’, ‘mismatch’, ‘gapopen’, ‘qstart’, ‘qend’, ‘sstart’, ‘send’, ‘evalue’, ‘bitscore’])) TO 'diamond_duckdb.parquet' WITH (FORMAT 'PARQUET')"
+The DuckDB memory limit and thread count may be changed depending on the system specs.
 
 Benchmarks:
 
-|Size | TSV to Parquet |  TSV in DuckDB database |
+|Size | TSV to Parquet |  TSV to DuckDB database |
 |:----------|:---------------|:------|
 |12 GB| 0m33.157s      | 0m30.596s |
 |24 GB| 1m4.645s       |   0m51.964s |
@@ -54,5 +38,5 @@ Benchmarks:
 |96 GB| 3m59.649s   |    3m2.770s |
 |192 GB| 9m26.08s  |    7m20.66s |
 
-The benchmark was run on max. 20 cores in parallel.  
-On a MacBook, it took 6 min to read a 12 GB TSV file into Parquet.
+The benchmark was run on max. 20 cores in parallel.
+On a MacBook, it took 6 minutes to convert a 12 GB TSV file into Parquet.
