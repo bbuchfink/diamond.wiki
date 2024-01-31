@@ -35,7 +35,8 @@ Cluster an input database of protein sequences.
   and may still be exceeded in certain cases. Decrease this number in case the tool fails due to running
   out of memory. **Note that higher numbers increase the performance by a lot, so it is strongly
   recommended to always set this option.** Note that this option affects the algorithm and therefore
-  the results. Clustering is a heuristic procedure with no unique solution.
+  the results. Clustering is a heuristic procedure with no unique solution. Note that higher numbers
+  also increase the use of temporary disk space.
 
 - `--approx-id #`
 
