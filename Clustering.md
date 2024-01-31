@@ -9,7 +9,14 @@ Basic command line example:
 
 ```
 diamond cluster -d INPUT_FILE -o OUTPUT_FILE --approx-id 30 -M 64G
-```  
+```
+
+When using the clustering feature, please cite:
+
+-   Buchfink B, Ashkenazy H, Reuter K, Kennedy JA, Drost HG, \"Sensitive clustering
+    of protein sequences at tree-of-life scale using DIAMOND DeepClust\", *bioRxiv*
+    2023.01.24.525373; doi: https://doi.org/10.1101/2023.01.24.525373 
+
 
 # Cluster workflow
 
