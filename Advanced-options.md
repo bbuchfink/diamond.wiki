@@ -27,8 +27,8 @@
     
     Setting this option to `full` will compute full-matrix instead of banded
     Smith Waterman extensions, vectorized using the SWIPE algorithm. Full-matrix
-    extensions are more accurate but will reduce performance. *Supported since
-    v2.0.7.*
+    extensions are more accurate but will reduce performance. *(Option supported
+    since v2.0.7.)*
 
   - `--band #`  
       
