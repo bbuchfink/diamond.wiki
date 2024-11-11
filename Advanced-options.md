@@ -14,8 +14,8 @@
   - `--motif-masking (0,1)`
 
     Enable soft-masking of a fixed set of highly abundant sequence motifs.
-    Enabled by default in the fast, default, mid-sensitive and sensitive mode.
-    (*Supported since v2.0.12*)
+    Enabled by default in the `--faster`, `--fast`, *default*, `--mid-sensitive`
+    and `--sensitive` modes. (*Option supported since v2.0.12*)
 
   - `--ext (banded-fast,banded-slow,full)`
   
