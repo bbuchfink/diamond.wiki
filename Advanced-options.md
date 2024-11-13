@@ -9,7 +9,7 @@
 
     Cutoff for masking low complexity seeds in bits/letter. The defaults
     are 0.9 for the fast mode, 0.8 for the default mode and 1.0 otherwise.
-    (*Supported since v2.0.12*)
+    (*Option supported since v2.0.12*)
 
   - `--motif-masking (0,1)`
 
