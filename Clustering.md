@@ -83,7 +83,7 @@ all sequences in the original database against their assigned representative seq
   where the query and subject correspond to the representative and the cluster member sequence respectively.
   
 These parameters of the `cluster` workflow apply accordingly: `--database/-d`, `--out/-o`, `--header`,
-`--memory-limit/-M`, `--approx-id`, `--member-cover`.
+`--memory-limit/-M`.
 
 # `recluster` workflow
 
