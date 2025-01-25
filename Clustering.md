@@ -8,8 +8,15 @@ computation, but their fulfillment is not always guaranteed, unless the `reclust
 Basic command line example:
 
 ```
+# fast clustering with linear scaling
+diamond linclust -d INPUT_FILE -o OUTPUT_FILE --approx-id 30 -M 64G
+# sensitive clustering using all-vs-all alignment
 diamond cluster -d INPUT_FILE -o OUTPUT_FILE --approx-id 30 -M 64G
 ```
+
+The `linclust` workflow is faster and more efficient, but less sensitive. Both workflows can be used to cluster
+at any sequence identity threshold. For clustering very large datasets at higher identities of >50% the `linclust`
+workflow is particularly recommended as clustering based on all-vs-all alignment can become very expensive here.
 
 When using the clustering feature, please cite:
 
@@ -56,6 +63,11 @@ Cluster an input database of protein sequences.
 
   The minimum coverage of the cluster member sequence by the representative (in %). This is a unidirectional
   coverage i.e. a minimum coverage of the representative is not required. The default is 80%.
+
+- `--mutual-cover #`
+
+  The minimum coverage of both the cluster member sequence and the cluster representative sequence (in %).
+  This enables bi-directional coverage clustering and overrides the `--member-cover` option. 
   
 - `--no-block-size-limit`
 
