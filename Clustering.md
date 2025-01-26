@@ -56,8 +56,8 @@ Cluster an input database of protein sequences.
 
   The identity cutoff for the clustering (in %). Note that for performance reasons, the setting refers
   to the approximate sequence identity derived as a linear regression from the bitscore, not the actual
-  number of identities in the alignment. The default value is 50% when running `diamond cluster` and
-  0% when running `diamond deepclust`.
+  number of identities in the alignment. The default value is 90% when running `diamond linclust`, 50%
+  when running `diamond cluster` and 0% when running `diamond deepclust`.
   
 - `--member-cover #`
 
