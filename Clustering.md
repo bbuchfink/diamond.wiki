@@ -1,7 +1,7 @@
 DIAMOND clusters protein sequences analogous to CD-HIT or UCLUST based on a user-defined clustering criterion,
 finding a set of representative sequences (also called centroids) and assigning each input sequence to the cluster
 of one representative such that the clustering criterion vs. the representative is fulfilled. The clustering criterion
-is defined by sequence coverage of the local alignment as well its sequence identity (see below). Note that
+is defined by sequence coverage of the local alignment as well as its sequence identity (see below). Note that
 due to the heuristic nature of the cascaded clustering algorithm, these cutoff values serve to guide the
 computation, but their fulfillment is not always guaranteed, unless the `recluster` workflow is used (see below).
 
