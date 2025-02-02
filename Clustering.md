@@ -25,7 +25,7 @@ When using the clustering feature, please cite:
     2023.01.24.525373; doi: https://doi.org/10.1101/2023.01.24.525373 
 
 
-# Cluster workflow
+# `cluster`/`linclust` workflow
 
 Cluster an input database of protein sequences.
 
