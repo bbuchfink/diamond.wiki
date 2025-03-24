@@ -1,1 +1,1 @@
-M option is not allowed, please remove it
+M option for the diamond realign  is not allowed, please remove it
