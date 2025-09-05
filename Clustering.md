@@ -12,6 +12,8 @@ Basic command line example:
 diamond linclust -d INPUT_FILE -o OUTPUT_FILE --approx-id 30 -M 64G
 # sensitive clustering using all-vs-all alignment
 diamond cluster -d INPUT_FILE -o OUTPUT_FILE --approx-id 30 -M 64G
+# deep clustering (no identity cutoff)
+diamond deepclust -d INPUT_FILE -o OUTPUT_FILE -M 64G
 ```
 
 The `linclust` workflow is faster and more efficient, but less sensitive. Both workflows can be used to cluster
@@ -25,7 +27,7 @@ When using the clustering feature, please cite:
     2023.01.24.525373; doi: https://doi.org/10.1101/2023.01.24.525373 
 
 
-# `cluster`/`linclust` workflow
+# `cluster`/`linclust`/`deepclust` workflow
 
 Cluster an input database of protein sequences.
 
