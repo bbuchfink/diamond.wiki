@@ -82,6 +82,10 @@ Cluster an input database of protein sequences.
   can be appended to trigger linearization of the search
   (e.g. `faster_lin fast default sensitive very-sensitive`). When missing, this parameter is automatically
   chosen based on the `--approx-id` parameter.
+
+- `--parallel-tmpdir`
+
+  Shared working directory for running multiple processes: [read more](../How-to-cluster-huge-datasets)
   
 # `realign` workflow
 
