@@ -85,7 +85,7 @@ Cluster an input database of protein sequences.
 
 - `--parallel-tmpdir`
 
-  Shared working directory for running multiple processes: [read more](wiki/How-to-cluster-huge-datasets)
+  Shared working directory for running multiple processes: [read more](How-to-cluster-huge-datasets)
   
 # `realign` workflow
 
