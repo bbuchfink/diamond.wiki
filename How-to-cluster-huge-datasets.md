@@ -6,7 +6,7 @@ Say we want to cluster at threshold values of 30% sequence identity and 90% cove
 
 Multiple processes need to be run with the same parameters, input files and shared working directory (not necessarily simultaneously). A subdirectory named `diamond-tmp-2.1.14` will be created there. This directory needs to be removed before running any independent clustering workflows with the same shared working directory. `input.tsv` is a 2-column TSV file, the first column is the path to a FASTA file containing the sequences, the second column is the number of sequences in that file. For best efficiency, the input database should be split into sufficiently small files (ideally as many as worker threads on all nodes). The output file will list ordinal IDs of representative and member sequences, defined by the linear order in `input.tsv`.
 
-When the sensitivity of full all-vs-all alignment is desired, the representatives from the `linclust` run should be subjected to further rounds of all-vs-all alignment. You can create a FASTA file of the representatives, build a diamond database from it and then run all-vs-all alignment using the multiprocessing feature of the alignment workflow if needed.
+When the sensitivity of full all-vs-all alignment is desired, the representatives from the `linclust` run should be subjected to further rounds of all-vs-all alignment. The `--parallel-tmpdir` option is only directly supported for the `linclust` and the alignment workflows. You can create a FASTA file of the representatives, build a diamond database from it and then run all-vs-all alignment using the multiprocessing feature of the alignment workflow if needed.
 
 To set up a multi-node run we use the `--mp-init` option once on a head node:
 
