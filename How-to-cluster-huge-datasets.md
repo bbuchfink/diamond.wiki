@@ -1,15 +1,12 @@
 Clustering huge input files of several billion protein sequences may not finish in reasonable time using the standard `cluster` workflow on a single server and should usually be done on a compute cluster with a multi-node setup.
 
-Say we want to cluster at threshold values of 30% sequence identity and 90% coverage, the first step should always be to run the `linclust` workflow:
+Say we want to cluster at threshold values of 30% sequence identity and 90% coverage, the first step should be to run the `linclust` workflow, which supports (since v2.1.14) parallel processing on multiple nodes:
 
-    diamond linclust -d input.faa -o clusters.tsv -M 500G --approx-id 30 --member-cover 90
+    diamond linclust -d input.tsv -o clusters.tsv -M 500G --approx-id 30 --member-cover 90 --parallel-tmpdir /path/to/shared/working/dir/
 
-The `linclust` workflow is highly efficient and can process input files of several billion sequences within days on a single server. For clustering at 90% identity and above, running `linclust` is likely sufficient (although some clusterable homologs may be missed).
+Multiple processes need to be run with the same parameters, input files and shared working directory (not necessarily simultaneously). A subdirectory named `diamond-tmp-2.1.14` will be created there. This directory needs to be removed before running any independent clustering workflows with the same shared working directory. `input.tsv` is a 2-column TSV file, the first column is the path to a FASTA file containing the sequences, the second column is the number of sequences in that file. For best efficiency, the input database should be split into sufficiently small files (ideally as many as worker threads on all nodes). The output file will list ordinal IDs of representative and member sequences, defined by the linear order in `input.tsv`.
 
-When clustering deeper and more sensitively, the representatives from the first run should be subjected to a further round of all-vs-all alignment. To get a FASTA file of the representatives, a third party tool like `seqtk` can be used:
-
-    seqtk subseq input.faa <(cut -f1 clusters.tsv | uniq) > reps.faa
-    diamond makedb --in reps.faa -d reps
+When the sensitivity of full all-vs-all alignment is desired, the representatives from the `linclust` run should be subjected to further rounds of all-vs-all alignment. You can create a FASTA file of the representatives, build a diamond database from it and then run all-vs-all alignment using the multiprocessing feature of the alignment workflow if needed.
 
 To set up a multi-node run we use the `--mp-init` option once on a head node:
 
