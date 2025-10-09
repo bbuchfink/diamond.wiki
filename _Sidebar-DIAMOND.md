@@ -10,6 +10,7 @@
   * [File formats](https://github.com/bbuchfink/diamond/wiki/File-formats)
   * [Distributed computing](https://github.com/bbuchfink/diamond/wiki/6.-Distributed-computing)
   * [Miscellaneous](https://github.com/bbuchfink/diamond/wiki/5.-Advanced-topics)
+  * [Deprecated options](https://github.com/bbuchfink/diamond/wiki/Deprecated-options)
 * [Benchmarks](https://github.com/bbuchfink/diamond/wiki/Benchmarks)
   * [Small query](https://github.com/bbuchfink/diamond/wiki/Small-query-benchmark)
   * [Repeat masking](https://github.com/bbuchfink/diamond/wiki/Repeat-masking-benchmark)
