@@ -20,7 +20,7 @@ The call above should be executed in a parallel way on many compute nodes. When 
 
     cat out_* > out.tsv
     samtools faidx reps.faa
-    diamond greedy-vertex-cover --edges out.tsv -d reps.faa.fai --edge-format triplet -o clusters_round_2.tsv
+    diamond greedy-vertex-cover --edges out.tsv -d reps.faa.fai --edge-format triplet -o clusters_round_2.tsv --connected-component-depth 0
 
 The resulting representative sequences of this clustering can then be subjected to another round of all-vs-all alignment and clustering. Note that the `greedy-vertex-cover` workflow does not group the output file by clusters, so use `cut -f1 clusters_round_2.tsv | sort -u` to obtain a list of representatives. To compute a deeper clustering, it is recommended to chain multiple rounds with increasing sensitivity, e.g. `--fast`, *default*, `--sensitive`, `--very-sensitive`.
 
