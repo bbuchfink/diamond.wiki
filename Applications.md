@@ -21,3 +21,7 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=1vmcbVMAAAAJ:q3oQSFYPqjQC
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=1vmcbVMAAAAJ:zA6iFVUQeVQC
+
+*  HUMAnN2
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=U7Zah1YAAAAJ:rbGdIwl2e6cC
