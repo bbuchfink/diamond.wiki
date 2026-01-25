@@ -15,3 +15,9 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:2VqYfGB8ITEC
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:9yKSN-GCB0IC
+
+*  OrthoFinder
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=1vmcbVMAAAAJ:q3oQSFYPqjQC
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=1vmcbVMAAAAJ:zA6iFVUQeVQC
