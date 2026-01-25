@@ -1,0 +1,17 @@
+Incomplete list of tools, pipelines, products and services that use DIAMOND (let me know if I missed something).
+
+*  antiSMASH
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:r_AWSJRzSzQC
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:fbc8zXXH2BUC
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:u5HHmVD_uO8C
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:0izLItjtcgwC
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:6yz0xqPARnAC
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:2VqYfGB8ITEC
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=b8ihZ-oAAAAJ:9yKSN-GCB0IC
