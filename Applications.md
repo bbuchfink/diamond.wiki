@@ -25,3 +25,9 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
 *  HUMAnN2
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=U7Zah1YAAAAJ:rbGdIwl2e6cC
+
+*  eggNOG-mapper
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=lUCR9rIAAAAJ:bbjcffOLshcC
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=lUCR9rIAAAAJ:g30IDTdgJMgC
