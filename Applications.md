@@ -56,6 +56,10 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=qeqMb-UAAAAJ:YOwf2qJgpHMC
 
+*  hoodini
+
+   https://github.com/pentamorfico/hoodini
+
 *  FastSpeciesTree
 
    https://www.biorxiv.org/content/10.64898/2026.01.20.700630v1.abstract
