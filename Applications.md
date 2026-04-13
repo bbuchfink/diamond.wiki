@@ -38,6 +38,10 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
 
    https://github.com/Gaius-Augustus/BRAKER4
 
+*  GALBA
+
+   https://github.com/Gaius-Augustus/GALBA2
+
 *  Anvi'o
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=GtLLuxoAAAAJ:TQgYirikUcIC
