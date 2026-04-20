@@ -56,7 +56,7 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
 
 *  DeepARG
 
-   https://scholar.google.com/citations?view_op=view_citation&hl=de&user=CVTL4DIAAAAJ&citation_for_view=CVTL4DIAAAAJ:WF5omc3nYNoC
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=CVTL4DIAAAAJ:WF5omc3nYNoC
 
 *  panX
 
