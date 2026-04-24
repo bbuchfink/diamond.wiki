@@ -42,6 +42,10 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
 
    https://github.com/Gaius-Augustus/GALBA2
 
+*  Tiberius
+
+   https://scholar.google.com/citations?view_op=view_citation&citation_for_view=Tfok3jQAAAAJ:pyW8ca7W8N0C
+
 *  Anvi'o
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=GtLLuxoAAAAJ:TQgYirikUcIC
