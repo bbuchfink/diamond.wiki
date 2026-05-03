@@ -70,6 +70,8 @@ Cluster an input database of protein sequences.
 
   The minimum coverage of both the cluster member sequence and the cluster representative sequence (in %).
   This enables bi-directional coverage clustering and overrides the `--member-cover` option. 
+
+<img src="https://github.com/bbuchfink/diamond/wiki/coverage1.svg" alt="Coverage">
   
 - `--no-block-size-limit`
 
