@@ -3,22 +3,23 @@ finding a set of representative sequences (also called centroids) and assigning 
 of one representative such that the clustering criterion vs. the representative is fulfilled. The clustering criterion
 is defined by sequence coverage of the local alignment as well as its sequence identity (see below). Note that
 due to the heuristic nature of the cascaded clustering algorithm, these cutoff values serve to guide the
-computation, but their fulfillment is not always guaranteed, unless the `recluster` workflow is used (see below).
+computation, but their fulfillment is not always guaranteed (also see [Advanced options](Clustering-advanced-options))
 
 Basic command line example:
 
 ```
-# fast clustering with linear scaling
+# fast clustering with linear scaling (30% identity cutoff)
 diamond linclust -d INPUT_FILE -o OUTPUT_FILE --approx-id 30 -M 64G
-# sensitive clustering using all-vs-all alignment
+# sensitive clustering using all-vs-all alignment (30% identity cutoff)
 diamond cluster -d INPUT_FILE -o OUTPUT_FILE --approx-id 30 -M 64G
-# deep clustering (no identity cutoff)
-diamond deepclust -d INPUT_FILE -o OUTPUT_FILE -M 64G
 ```
 
 The `linclust` workflow is faster and more efficient, but less sensitive. Both workflows can be used to cluster
 at any sequence identity threshold. For clustering very large datasets at higher identities of >50% the `linclust`
 workflow is particularly recommended as clustering based on all-vs-all alignment can become very expensive here.
+
+There is also the `deepclust` workflow which is identical to `cluster` except that
+the default value for `--approx-id` is 0 instead of 50.
 
 When using the clustering feature, please cite:
 
@@ -33,26 +34,30 @@ Cluster an input database of protein sequences.
 
 - `--database/-d`
 
-  The input sequence database. Supported formats are FASTA and DIAMOND (`.dmnd`) format.
+  The input sequence database. Supported formats are FASTA, BLAST and DIAMOND (`.dmnd`)
+  format.
   
 - `--out/-o`
 
-  Output file. This is a 2-column tabular file with the representative accession as the first column
-  and the member sequence accession as the second column. More elaborate output can be retrieved using the
-  `realign` workflow.
-  
-- `--header`
-
-  Enable a header line in the output file.
+  Output file. This is a 2-column tabular file with the cluster representative accession as
+  the first column and the cluster member sequence accession as the second column. More
+  elaborate output can be retrieved using the `realign` workflow.
   
 - `--memory-limit/-M #`
 
-  Set a memory limit for the diamond process (for example: `-M 64G`). This is not a hard upper limit
-  and may still be exceeded in certain cases. Decrease this number in case the tool fails due to running
-  out of memory. **Note that higher numbers increase the performance by a lot, so it is strongly
-  recommended to always set this option.** Note that this option affects the algorithm and therefore
-  the results. Clustering is a heuristic procedure with no unique solution. Note that higher numbers
-  also increase the use of temporary disk space.
+  Set a memory limit for the diamond process (for example: `-M 64G`). **Note that higher
+  numbers increase the performance by a lot, so it is strongly recommended to always set
+  this option.**
+
+  This is not a hard upper limit and may still be exceeded in certain cases. Decrease this
+  number in case the tool fails due to running out of memory. 
+
+  Note that this option affects the algorithm and therefore the results. Clustering is a
+  heuristic procedure with no unique solution.
+
+- `--header`
+
+  Enable a header line in the output file.
 
 - `--approx-id #`
 
@@ -63,8 +68,9 @@ Cluster an input database of protein sequences.
   
 - `--member-cover #`
 
-  The minimum coverage of the cluster member sequence by the representative (in %). This is a unidirectional
-  coverage i.e. a minimum coverage of the representative is not required. The default is 80%.
+  The minimum coverage of the cluster member sequence by the representative (in %). This is a 
+  uni-directional coverage i.e. a minimum coverage of the representative is not required. The default
+  is 80%.
 
 - `--mutual-cover #`
 
@@ -81,9 +87,9 @@ Cluster an input database of protein sequences.
 
   Set the sequence of clustering rounds for cascaded clustering as a space-separated list. Permitted
   keywords are the sensitivity switches of the alignment workflow (e.g. `sensitive`). The suffix `_lin`
-  can be appended to trigger linearization of the search
-  (e.g. `faster_lin fast default sensitive very-sensitive`). When missing, this parameter is automatically
-  chosen based on the `--approx-id` parameter.
+  can be appended to trigger linearization of the search (linclust mode) (e.g. `faster_lin fast default
+  sensitive very-sensitive`). When missing, this parameter is automatically chosen based on the
+  `--approx-id` parameter.
 
 - `--parallel-tmpdir`
 
