@@ -81,7 +81,7 @@ Cluster an input database of protein sequences.
   This enables bi-directional coverage clustering and overrides the `--member-cover` option.
 
   This is a more conservative setting for clustering full-length protein sequences and cluster members
-  are required to share the same domain architecture.
+  being required to share the same domain architecture.
 
 <img src="https://github.com/bbuchfink/diamond/wiki/coverage1.svg" alt="Coverage">
 
