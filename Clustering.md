@@ -23,10 +23,9 @@ the default value for `--approx-id` is 0 instead of 50.
 
 When using the clustering feature, please cite:
 
--   Buchfink B, Ashkenazy H, Reuter K, Kennedy JA, Drost HG, \"Sensitive clustering
-    of protein sequences at tree-of-life scale using DIAMOND DeepClust\", *bioRxiv*
-    2023.01.24.525373; doi: https://doi.org/10.1101/2023.01.24.525373 
-
+-   Buchfink BJ, Barbé É, Ashkenazy H, Reuter K, Kennedy JA, Drost HG, \"Clustering the protein
+    universe of life using DIAMOND DeepClust\", *Nature Methods* **23**, 724-727 (2026).
+    [doi:10.1038/s41592-026-03030-z](https://doi.org/10.1038/s41592-026-03030-z)
 
 # `cluster`/`linclust`/`deepclust` workflow
 
@@ -78,11 +77,7 @@ Cluster an input database of protein sequences.
   This enables bi-directional coverage clustering and overrides the `--member-cover` option. 
 
 <img src="https://github.com/bbuchfink/diamond/wiki/coverage1.svg" alt="Coverage">
-  
-- `--no-block-size-limit`
 
-  Do not limit the block size to recommended maximums.
-  
 - `--cluster-steps`
 
   Set the sequence of clustering rounds for cascaded clustering as a space-separated list. Permitted
@@ -97,7 +92,7 @@ Cluster an input database of protein sequences.
   
 # `realign` workflow
 
-Given a clustering computed by the `cluster` workflow as input, this workflow computes alignments of
+Given a clustering computed by the clustering workflows as input, this workflow computes alignments of
 all sequences in the original database against their assigned representative sequences.
 
 - `--clusters`
@@ -111,48 +106,7 @@ all sequences in the original database against their assigned representative seq
 These parameters of the `cluster` workflow apply accordingly: `--database/-d`, `--out/-o`, `--header`,
 `--memory-limit/-M`.
 
-# `recluster` workflow
-
-Fixes errors in a given clustering where a cluster member sequence does not satisfy the clustering criterion
-against its representative. Such errors may arise due to the heuristic nature of the cascaded clustering algorithm
-due to the merging of clusters based on alignments of their representative sequences.
-
-These parameters of the `cluster` workflow apply accordingly: `--database/-d`, `--out/-o`, `--header`,
-`--memory-limit/-M`, `--approx-id`, `--no-block-size-limit`, `--member-cover`.
-
-# `reassign` workflow
-
-For a given clustering, attempts to reassign all non-representative sequences to the closest representative
-sequence that satisfies the clustering criterion as measured by the e-value of the local alignment.
-
-These parameters of the `cluster` workflow apply accordingly: `--database/-d`, `--out/-o`, `--header`,
-`--memory-limit/-M`, `--approx-id`, `--no-block-size-limit`, `--member-cover`.
-
-# `greedy-vertex-cover` workflow
-
-Compute greedy vertex cover clustering based on alignment input.
-
-- `--edges`
-  Input file containing alignments/graph edges for clustering. By default, a TSV file with 5 columns is
-  expected: query target query-cover target-cover edge-weight.
-
-- `--database/-d`
-  A TSV file whose first column needs to be a list of all accessions that occur in the edges file as
-  either query or target. This must *not* be a sequence database file.
-  
-- `--edge-format (triplet)`
-  Enable triplet edge format: query target edge-weight. The semantic is *unidirectional* representation
-  of the query by the target.
-
-- `--centroid-out`
-  Output file for representative list.
-
-- `--out/-o`
-  The output clustering as a 2-column TSV format. This file does *not* group clusters together.
-  
-These parameters of the `cluster` workflow apply accordingly: `--header`, `--member-cover`.
-
 # Alignment options
 
-Many (but not all) options of the alignment workflow can also be used for the clustering workflows,
+Many (but not all) options of the alignment workflows can also be used for the clustering workflows,
 e.g. `--threads/-p`, `--evalue/-e`.
