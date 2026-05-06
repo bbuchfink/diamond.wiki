@@ -20,7 +20,7 @@ always guaranteed.
 This is not usually a problem as such cutoff values are pretty arbitrary numbers anyway and the
 deviations from them are mostly small.
 
-If you application requires strict adherence to the clustering criterion, this workflow will recompute
+If your application requires strict adherence to the clustering criterion, this workflow will recompute
 a new clustering from an existing clustering of the same dataset to ensure that all cluster member
 sequences satisfy the criterion vs their representative.
 
