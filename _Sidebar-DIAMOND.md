@@ -5,6 +5,7 @@
   * [Advanced options](https://github.com/bbuchfink/diamond/wiki/Advanced-options)
 * [Clustering](https://github.com/bbuchfink/diamond/wiki/Clustering)
   * [How to cluster huge datasets](https://github.com/bbuchfink/diamond/wiki/How-to-cluster-huge-datasets)
+  * [Advanced options](https://github.com/bbuchfink/diamond/wiki/Clustering-advanced-options)
 * [Support & FAQ](https://github.com/bbuchfink/diamond/wiki/4.-Support-&-FAQ)
 * Advanced topics
   * [File formats](https://github.com/bbuchfink/diamond/wiki/File-formats)

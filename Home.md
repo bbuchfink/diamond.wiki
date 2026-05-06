@@ -2,7 +2,7 @@
 
 ```bash
 # downloading the tool
-wget http://github.com/bbuchfink/diamond/releases/download/v2.1.24/diamond-linux64.tar.gz
+wget http://github.com/bbuchfink/diamond/releases/download/v2.1.25/diamond-linux64.tar.gz
 tar xzf diamond-linux64.tar.gz
 # creating a diamond-formatted database file
 ./diamond makedb --in reference.fasta -d reference
@@ -15,9 +15,9 @@ update_blastdb.pl --decompress --blastdb_version 5 swissprot
 ./diamond blastp -d swissprot -q queries.fasta -o matches.tsv
 
 # running fast clustering with linear scaling (30% identity threshold)
-diamond linclust -d reference.fasta -o clusters.tsv --approx-id 30 -M 64G
+./diamond linclust -d reference.fasta -o clusters.tsv --approx-id 30 -M 64G
 # running sensitive clustering using all-vs-all alignment (30% identity threshold)
-diamond cluster -d reference.fasta -o clusters.tsv --approx-id 30 -M 64G
+./diamond cluster -d reference.fasta -o clusters.tsv --approx-id 30 -M 64G
 ```
 
 > [!IMPORTANT]
