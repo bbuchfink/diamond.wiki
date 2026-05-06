@@ -71,10 +71,17 @@ Cluster an input database of protein sequences.
   uni-directional coverage i.e. a minimum coverage of the representative is not required. The default
   is 80%.
 
+  This is the tool's default mode and generally recommended for processing large datasets, the
+  application is mainly compression/dimensionality reduction, or the data may contain many fragments,
+  as usually happens. 
+
 - `--mutual-cover #`
 
   The minimum coverage of both the cluster member sequence and the cluster representative sequence (in %).
-  This enables bi-directional coverage clustering and overrides the `--member-cover` option. 
+  This enables bi-directional coverage clustering and overrides the `--member-cover` option.
+
+  This is a more conservative setting for clustering full-length protein sequences and cluster members
+  are required to share the same domain architecture.
 
 <img src="https://github.com/bbuchfink/diamond/wiki/coverage1.svg" alt="Coverage">
 
