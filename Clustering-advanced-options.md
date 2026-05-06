@@ -9,6 +9,8 @@
 > [!WARNING]
 > This workflow has been temporarily removed from the tool in v2.1.25.
 
+Recompute clustering for strict cutoff values.
+
 The clustering criterion parameters (`--approx-id`, `--member-cover`, `--mutual-cover`) set cutoff values
 for the local alignments between the cluster member and cluster representative sequences. These cutoffs
 serve to guide the computation, but due to the heuristic nature of the cascaded clustering algorithm,
