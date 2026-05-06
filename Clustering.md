@@ -93,6 +93,8 @@ Cluster an input database of protein sequences.
   sensitive very-sensitive`). When missing, this parameter is automatically chosen based on the
   `--approx-id` parameter.
 
+<img src="https://github.com/bbuchfink/diamond/wiki/cascaded.svg" alt="Coverage">
+
 - `--parallel-tmpdir`
 
   Shared working directory for running multiple processes: [read more](How-to-cluster-huge-datasets)
