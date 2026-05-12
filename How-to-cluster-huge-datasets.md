@@ -1,5 +1,5 @@
 > [!WARNING]
-> This document applies to DIAMOND v2.1.25 or later.
+> This document applies to DIAMOND v2.2.0 or later.
 
 For clustering a huge input file of several billion sequences, the first reasonable option is
 to use the `linclust` workflow on a single server, possibly adjusting `--approx-id`. This
@@ -11,19 +11,21 @@ increase sensitivity, you can use the `cluster` workflow and add all-vs-all alig
 The `linclust` workflow can be run in parallel across multiple compute nodes using the
 `--parallel-tmpdir` option.
 
-Say we want to cluster at threshold values of 30% sequence identity and 90% coverage, the first
-step would be:
+Say we want to cluster at cutoff values of 30% sequence identity and 90% member coverage, the
+first step would be (on a system with 500 GB of memory):
 
-    diamond linclust -d input.tsv -o clusters.tsv -M 500G --approx-id 30 --member-cover 90 --parallel-tmpdir /path/to/shared/working/dir/
+    diamond linclust -d input.fasta -o clusters.tsv -M 500G --approx-id 30 --member-cover 90 \
+        --parallel-tmpdir /path/to/shared/working/dir/
 
 Multiple processes need to be run with the same parameters, input files and shared working directory
- (not necessarily simultaneously). A subdirectory named `diamond-tmp-2.1.25` will be created there.
-This directory needs to be removed before running any independent clustering workflows with the same
-shared working directory. `input.tsv` is a 2-column TSV file, the first column is the path to a FASTA
-file containing the sequences, the second column is the number of sequences in that file. For best
-efficiency, the input database should be split into sufficiently small files (ideally as many as worker
-threads on all nodes). The output file will list ordinal IDs of representative and member sequences,
-defined by the linear order in `input.tsv`.
+ (not necessarily simultaneously). Processes can run on different servers as long as they have shared
+file system.
+
+A subdirectory named `diamond-tmp-2.2.0` will be created in the shared working directory. This
+directory needs to be removed before running any independent clustering workflows with the same
+shared working directory.
+
+The input file can be a FASTA file, BLAST database or DIAMOND binary database format (`.dmnd` extension).
 
 # Parallel all-vs-all alignment
 
