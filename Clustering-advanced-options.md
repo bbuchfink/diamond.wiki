@@ -4,6 +4,10 @@
 
   Do not limit the block size to recommended maximums.
 
+- `--no-reassign`
+
+  Do not reassign cluster members to closest representative after greedy vertex cover clustering.
+
 # `recluster` workflow
 
 > [!WARNING]
@@ -75,4 +79,4 @@ Compute a clustering (using the greedy vertex cover algorithm) based on an input
   input alignments by the coverages (setting the `--member-cover` or `--mutual-cover` options will *not*
   filter according to mutual coverage in this workflow).
   
-These parameters of the `cluster` workflow apply accordingly: `--header`.
+These parameters of the `cluster` workflow apply accordingly: `--header`, `--no-reassign`.
