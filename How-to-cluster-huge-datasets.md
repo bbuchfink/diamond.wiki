@@ -62,3 +62,12 @@ To compute a deeper clustering, it is recommended to chain multiple rounds with 
 e.g. `--fast`, *default*, `--sensitive`, `--very-sensitive`.
 
 See also: [Distributed computing](6.-Distributed-computing)
+
+# Debugging
+
+This feature is still in development and issues may occur. The `-M` option is not a hard memory
+limit. If a job fails due to running out of memory, substantially reduce this number.
+
+It helps to run the software using `--log` to get more verbose console output. For making a support
+request, ideally send the full console output on all nodes along with the `diamond_job.log` file
+that is stored in `diamond-tmp-2.2.0`.
