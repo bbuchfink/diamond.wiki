@@ -36,6 +36,9 @@ These parameters of the `cluster` workflow apply accordingly: `--database/-d`, `
 
 # `reassign` workflow
 
+> [!WARNING]
+> This workflow has been temporarily removed from the tool in v2.2.1.
+
 For a given clustering, attempts to reassign all non-representative sequences to the closest representative
 sequence that satisfies the clustering criterion as measured by the e-value of the local alignment.
 
