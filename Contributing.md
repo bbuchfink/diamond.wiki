@@ -7,9 +7,10 @@ give you feedback about what makes sense in my book. Drop me an email or live ch
 
 Do not fork this project off into your own personal version of DIAMOND and try to promote it as
 an alternative. Feed back your changes into the mainline and let the community benefit from them
-immediately. Great software is built as a community effort, not by fracturing it into
-god-knows-how-many forks that all claim to be better than the others. Use my knowledge and let's
-build something great together.
+immediately. Most biologists are not in the business of constantly trying new tools that claim to
+be better than something else. Great software is built as a community effort, not by fracturing it
+into god-knows-how-many forks that all claim to be better than the others. Use my knowledge and
+let us build something great together.
 
 There is a unit test suite that you can run by `ctest -C Release`. That will give you reasonable
 confidence that you did not break anything with your changes. However, these do not nearly
@@ -17,10 +18,10 @@ cover all features let alone possible code paths. The space of possible differen
 combinations and things that can happen during runtime is astronomical, and no tests can cover
 all of it. You are free to add new tests for anything that is missing.
 
-About the memory safety concept of Rust, that is relevant for many systems, but not such much
+About the memory safety concept of Rust, that is relevant for many systems, but not so much
 for bioinformatics tools. DIAMOND is just fine in C++. You can trust me on this, I'm a veteran
 with decades of experience, not a self-appointed expert who can prompt an AI. Do not rewrite
-something into a new language just because it's cool and fashionable.
+something into a new language just because it is cool and fashionable.
 
 I actively develop this project myself, so make sure to regularly merge against the current
 master. Also one more reason not to change the language, as that will let copies diverge until
