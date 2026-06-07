@@ -11,6 +11,12 @@ immediately. Great software is built as a community effort, not by fracturing it
 god-knows-how-many forks that all claim to be better than the others. Use my knowledge and let's
 build something great together.
 
+There is a unit test suite that you can run by `ctest -C Release`. That will give you reasonable
+confidence that you did not break anything with your changes. However, these do not nearly
+cover all features let alone possible code paths. The space of possible different parameter
+combinations and things that can happen during runtime is astronomical, and no tests can cover
+all of it. You are free to add new tests for anything that is missing.
+
 About the memory safety concept of Rust, that is relevant for many systems, but not such much
 for bioinformatics tools. DIAMOND is just fine in C++. You can trust me on this, I'm a veteran
 with decades of experience, not a self-appointed expert who can prompt an AI. Do not rewrite
@@ -19,4 +25,4 @@ something into a new language just because it's cool and fashionable.
 I will give due recognition to anybody who contributes to this work, including authorship on
 future publications.
 
-- Benjamin J. Buchfink, creator and developer of DIAMOND
+Benjamin J. Buchfink, creator and developer of DIAMOND
