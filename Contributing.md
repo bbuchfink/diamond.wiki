@@ -22,6 +22,10 @@ for bioinformatics tools. DIAMOND is just fine in C++. You can trust me on this,
 with decades of experience, not a self-appointed expert who can prompt an AI. Do not rewrite
 something into a new language just because it's cool and fashionable.
 
+I actively develop this project myself, so make sure to regularly merge against the current
+master. Also one more reason not to change the language, as that will let copies diverge until
+everybody is maximally confused about which one to use.
+
 I will give due recognition to anybody who contributes to this work, including authorship on
 future publications.
 
