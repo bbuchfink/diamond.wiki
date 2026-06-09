@@ -15,4 +15,5 @@
 * [Benchmarks](https://github.com/bbuchfink/diamond/wiki/Benchmarks)
   * [Small query](https://github.com/bbuchfink/diamond/wiki/Small-query-benchmark)
   * [Repeat masking](https://github.com/bbuchfink/diamond/wiki/Repeat-masking-benchmark)
+* [DeepClust data files](https://github.com/bbuchfink/diamond/wiki/DeepClust-data-files)
 * [Contributing](https://github.com/bbuchfink/diamond/wiki/Contributing)
