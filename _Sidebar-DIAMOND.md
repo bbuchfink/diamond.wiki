@@ -15,3 +15,4 @@
 * [Benchmarks](https://github.com/bbuchfink/diamond/wiki/Benchmarks)
   * [Small query](https://github.com/bbuchfink/diamond/wiki/Small-query-benchmark)
   * [Repeat masking](https://github.com/bbuchfink/diamond/wiki/Repeat-masking-benchmark)
+* [Contributing](https://github.com/bbuchfink/diamond/wiki/Contributing)
