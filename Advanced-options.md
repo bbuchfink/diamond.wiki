@@ -2,8 +2,10 @@
 
   - `--dbsize #`
 
-    Effective size of the database in letters (affects computation of
-    e-values).
+    Effective size of the database in letters (affects computation of e-values).
+    Setting this option will improve performance when using a FASTA file as
+    database, as the aligner does not require an initial pass through the file
+    for determining the letter count.
 
   - `--seed-cut #`
 
