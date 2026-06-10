@@ -38,3 +38,33 @@ clust_bigg2.fa: FASTA File containg all centroids representing clusters with mor
 (These files are contained within the archive clust_bigg2_mmseqs_db.tar.zst.)
 
 For more information see: https://github.com/drostlab/deepclust_colabfold
+
+# DeepClustParquet
+
+## How-to unpack the archives
+
+To decompress the data from the split tar achives use:
+
+`cat DeepClustParquet.tar.zst.?? | tar --zstd -xv`
+
+## List of files
+
+DeepClustParquet
+
+DeepClustParquet/persistent
+
+DeepClustParquet/clust_index_RowGroup.parquet
+
+DeepClustParquet/MD5SUM.txt
+
+DeepClustParquet/SeqIdMapClustId.parquet
+
+DeepClustParquet/joined_with_index_RowGroupFinal.parquet
+
+## Data integrity check
+
+After extracting the archives run
+
+`md5sum -c MD5SUM.txt`
+
+to check the integrity of the files based on their MD5 hash.
