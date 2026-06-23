@@ -4,6 +4,8 @@ and merge any sensible pull requests.
 
 For substantial changes, I would recommend you to seek discussion with me in advance so I can
 give you feedback about what makes sense in my book. Drop me an email or live chat on Discord.
+I do not prefer to have to parse through an enormous diff all at once, so coordinate with me and
+keep it one change at a time.
 
 Do not fork this project off into your own personal version of DIAMOND and try to promote it as
 an alternative. Feed back your changes into the mainline and let the community benefit from them
