@@ -40,7 +40,7 @@ RLLPLREHRALRTLGLIMGTFTLCWLPFFVANVVRAVGSPSLVPSPAFLALNWLGYANSAFNPLIYCRSP
 DFRSAFRRLLCRCGSGRPAEPSAAVPQTRLPSGAPEVLTSPAESRLCPPLDR
 ```
 
-We build a database for the first sequence the search against it with defaults (using BLAST v2.17.0):
+We build a database for the first sequence, then search against it with defaults (using BLAST v2.17.0):
 
 ```
 $ makeblastdb -in NP_000016.1.faa -out NP_000016.1 -parse_seqids -dbtype prot
