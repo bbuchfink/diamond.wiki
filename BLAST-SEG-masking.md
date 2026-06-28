@@ -28,7 +28,24 @@ FTLCWLPFFLANVLRALGGPSLVPGPAFLALNWLGYANSAFNPLIYCRSPDFRSAFrrll
 crcgrrlPPEPCAAARPALFPSGVPAARSSPAQPRLCQRLDGASWGVS
 ```
 
-We can see the masking indicated by lower case letters.
+We can see the masking indicated by lower case letters. We use this sequence as a query:
+
+```
+>KAM6220823.1 beta-3 adrenergic receptor [Rhynchocyon petersi]
+MALWPHGNSSLSSWPDVPTLEPNADDTSGLPGLPWAAALAGALLALAVLATVGGNLLVIVAIARTPRLQT
+ITNVFVTSLAAADLVVGLLVVPPGATLALTGHWPLGATGCELWTSVDVLCVTASIETLCALAVDRYLAVT
+NPLRYGALVTKRRARAAVVLVWVVSTAVSFAPIMSQWWRIGADAEAQRCHSNPRCCAFASNMPYALLSSL
+VSFYLPLLVMLFVYARVFIVATRQLRLLRQELGRFPAEDSPPAASRTRPAAPVARSASPPGVPACGRRSA
+RLLPLREHRALRTLGLIMGTFTLCWLPFFVANVVRAVGSPSLVPSPAFLALNWLGYANSAFNPLIYCRSP
+DFRSAFRRLLCRCGSGRPAEPSAAVPQTRLPSGAPEVLTSPAESRLCPPLDR
+```
+
+We build a database for the first sequence the search against it (using BLAST v2.17.0):
+
+```
+$ makeblastdb -in NP_000016.1.faa -out NP_000016.1 -parse_seqids -dbtype prot
+$ blastp -query KAM6220823.1.faa -db NP_000016.1
+```
 
 *Lessons learned*: Things can happen inside bioinformatics tools that are not written in any paper
 or any documentation or anywhere. Sometimes the developer is the only person in the world who
