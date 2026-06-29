@@ -1,6 +1,6 @@
-It is a little known fact that NCBI BLAST in `blastp` mode applies SEG low complexity masking[^1] to
-the target sequences by default. I asked GPT 5.5, Opus 4.8, Gemini and Groq if that was the case
-and they all told me no!
+It is a little known fact that NCBI BLAST in `blastp` mode applies SEG low complexity masking
+(Wootton and Federhen, 1996) to the target sequences by default. I asked GPT 5.5, Opus 4.8, Gemini
+and Groq if that was the case and they all told me no!
 
 Let us look at it based on one example:
 
@@ -162,5 +162,5 @@ approaches are important to combat it.
 or any documentation or anywhere. Sometimes the developer is the only person in the world who
 knows about them. Respect the people that understand the tools that billions of dollars' worth
 of science are being built on top of.
-
-[^1]: xxx
+***
+Wootton, J. C., and S. Federhen. 1996. “Analysis of Compositionally Biased Regions in Sequence Databases.” Methods in Enzymology 266: 554–71.
