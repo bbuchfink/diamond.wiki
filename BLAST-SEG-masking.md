@@ -155,6 +155,9 @@ Sbjct  361  XXXXXXXPPEPCAAARPALFPSGVPAARSSPAQPRLCQRLD  401
 Same 591 bits, 1523 raw score. The residues are masked by default and do not contribute to
 the alignment score.
 
+This cannot be disabled on the command line, only by setting `-comp_based_stats 0` which will
+also disable compositional matrix adjust and is usually not a good idea.
+
 *Is this good?* Most likely so. Protein alignment has a huge false positive probem, and masking
 approaches are important to combat it.
 
