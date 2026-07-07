@@ -2,7 +2,7 @@
 
 ```bash
 # downloading the tool
-wget http://github.com/bbuchfink/diamond/releases/download/v2.2.2/diamond-linux64.tar.gz
+wget http://github.com/bbuchfink/diamond/releases/download/v2.2.3/diamond-linux64.tar.gz
 tar xzf diamond-linux64.tar.gz
 # creating a diamond-formatted database file
 ./diamond makedb --in reference.fasta -d reference
