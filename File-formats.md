@@ -1,3 +1,8 @@
+Managing big sequence data in form of sequence databases comprising billions of sequences or
+alignment and clustering output files presents a particular challenge in itself that is not fully
+solved by just DIAMOND. Powerful technologies exist and should be used for that purpose, among which
+are [ClickHouse](https://clickhouse.com/) and [DuckDB](https://duckdb.org/).
+
 Parquet
 =======
 For making use of the DIAMOND output in the context of big data analytics, we recommend the
