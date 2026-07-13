@@ -1,10 +1,15 @@
 > [!WARNING]
-> This document applies to DIAMOND v2.2.0 or later.
+> This document applies to DIAMOND v2.2.4 or later.
 
 For clustering a huge input file of several billion sequences, the first reasonable option is
 to use the `linclust` workflow on a single server, possibly adjusting `--approx-id`. This
 should still finish in good time and provide good sensitivity at lower identity cutoffs. To
 increase sensitivity, you can use the `cluster` workflow and add all-vs-all alignment rounds.
+
+You can use the `--single-step` option together with `--parallel-tmpdir` (see below) to run
+a single computational step in the workflow and exit, then run the same command again to
+continue until finished. That can make it easier to orchestrate a big clustering run in a
+controlled way and help if jobs have a time limit.
 
 # Parallel linclust
 
@@ -21,7 +26,7 @@ Multiple processes need to be run with the same parameters, input files and shar
  (not necessarily simultaneously). Processes can run on different servers as long as they have shared
 file system.
 
-A subdirectory named `diamond-tmp-2.2.0` will be created in the shared working directory. This
+A subdirectory named `diamond-tmp-2.2.4` will be created in the shared working directory. This
 directory needs to be removed before running any independent clustering workflows with the same
 shared working directory.
 
@@ -74,4 +79,4 @@ limit. If a job fails due to running out of memory, substantially reduce this nu
 
 It helps to run the software using `--log` to get more verbose console output. For making a support
 request, ideally send the full console output on all nodes along with the `diamond_job.log` file
-that is stored in `diamond-tmp-2.2.0`.
+that is stored in `diamond-tmp-2.2.4`.
