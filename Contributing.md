@@ -27,7 +27,10 @@ with decades of experience, not a self-appointed expert who can prompt an AI. Do
 something into a new language just because it is cool and fashionable, and find a more
 worthwhile endeavour than reinventing the wheel. If the original developer and maintainer has
 abandoned his work, this is a legitimate road to go down, but if not, you should respect that
-person's wishes.
+person's wishes. Maybe a Rust rewrite is faster than the original, that is very well possible,
+but the same optimization would have been possible in C++ just as well. It is all compiled
+into the same assembly language in the end. AI can optimize C++ just like it can rewrite
+something into another language.
 
 Building good software is a continuous process, not a one time thing. DIAMOND is not a static
 entity that you can just clone and copy, but under constant motion. I actively develop this
