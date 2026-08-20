@@ -70,6 +70,10 @@ Incomplete list of tools, pipelines, products and services that use DIAMOND (let
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=CVTL4DIAAAAJ:WF5omc3nYNoC
 
+*  proteinortho
+
+   https://gitlab.com/paulklemm_PHD/proteinortho
+
 *  panX
 
    https://scholar.google.com/citations?view_op=view_citation&citation_for_view=dfvX0rMAAAAJ:M3NEmzRMIkIC
