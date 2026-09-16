@@ -27,6 +27,8 @@ When using the clustering feature, please cite:
     universe of life using DIAMOND DeepClust\", *Nature Methods* **23**, 724-727 (2026).
     [doi:10.1038/s41592-026-03030-z](https://doi.org/10.1038/s41592-026-03030-z)
 
+<img src="https://github.com/bbuchfink/diamond/wiki/cloud1.png" alt="Benchmark">
+
 # `cluster`/`linclust`/`deepclust` workflow
 
 Cluster an input database of protein sequences.
