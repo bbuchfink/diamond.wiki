@@ -75,7 +75,8 @@ See also: [Distributed computing](6.-Distributed-computing)
 # Debugging
 
 This feature is still in development and issues may occur. The `-M` option is not a hard memory
-limit. If a job fails due to running out of memory, substantially reduce this number.
+limit. If a job fails due to running out of memory, substantially reduce this number. Higher numbers
+for `-M` also increase temporary disk space use, so reduce this number if a run fails due to this.
 
 It helps to run the software using `--log` to get more verbose console output. For making a support
 request, ideally send the full console output on all nodes along with the `diamond_job.log` file
