@@ -53,6 +53,9 @@ Cluster an input database of protein sequences.
   This is not a hard upper limit and may still be exceeded in certain cases. Decrease this
   number in case the tool fails due to running out of memory. 
 
+  Higher numbers for `-M` also increase temporary disk space use, so reduce this number
+  if a run fails due to this.
+
   Note that this option affects the algorithm and therefore the results. Clustering is a
   heuristic procedure with no unique solution.
 
