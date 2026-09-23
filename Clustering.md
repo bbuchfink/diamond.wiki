@@ -27,6 +27,8 @@ When using the clustering feature, please cite:
     universe of life using DIAMOND DeepClust\", *Nature Methods* **23**, 724-727 (2026).
     [doi:10.1038/s41592-026-03030-z](https://doi.org/10.1038/s41592-026-03030-z)
 
+<img src="https://github.com/bbuchfink/diamond/wiki/cloud1.png" alt="Benchmark">
+
 # `cluster`/`linclust`/`deepclust` workflow
 
 Cluster an input database of protein sequences.
@@ -50,6 +52,9 @@ Cluster an input database of protein sequences.
 
   This is not a hard upper limit and may still be exceeded in certain cases. Decrease this
   number in case the tool fails due to running out of memory. 
+
+  Higher numbers for `-M` also increase temporary disk space use, so reduce this number
+  if a run fails due to this.
 
   Note that this option affects the algorithm and therefore the results. Clustering is a
   heuristic procedure with no unique solution.
