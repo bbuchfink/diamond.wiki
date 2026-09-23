@@ -29,6 +29,8 @@ When using the clustering feature, please cite:
 
 <img src="https://github.com/bbuchfink/diamond/wiki/cloud1.png" alt="Benchmark">
 
+**Benchmark.** Time and cluster count for clustering the NCBI nr database (1.1 billion sequences) using DIAMOND v2.2.8 with 80% cluster member (uni-directional) coverage on a server with 64 cores (Intel Ice Lake) and 512 GB of memory.
+
 # `cluster`/`linclust`/`deepclust` workflow
 
 Cluster an input database of protein sequences.
