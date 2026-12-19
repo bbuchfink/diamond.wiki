@@ -46,3 +46,6 @@
 - #302: [The leucine codon UUA may serve as a fourth stop codon in a clade of myxobacteria](https://conjectures.claude.com/genome-gazing/302)
 - #310: [A genome-reduced bacterium with bioluminescence genes may be inherited by the luminous tunicate Pyrosoma atlanticum](https://conjectures.claude.com/genome-gazing/310)
 - #321: [Telomerase protein and RNA genes may travel together on mobile elements and help build host telomeres](https://conjectures.claude.com/genome-gazing/321)
+
+# NASA
+I was contacted in December 2024 by Supply Chain Risk Management at NASA about code auditing and country of origin of contributors.
