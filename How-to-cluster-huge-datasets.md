@@ -1,5 +1,5 @@
 > [!WARNING]
-> This document applies to DIAMOND v2.2.4 or later.
+> This document applies to DIAMOND v2.2.9 or later.
 
 For clustering a huge input file of several billion sequences, the first reasonable option is
 to use the `linclust` workflow on a single server, possibly adjusting `--approx-id`. This
@@ -31,6 +31,16 @@ directory needs to be removed before running any independent clustering workflow
 shared working directory.
 
 The input file can be a FASTA file, BLAST database or DIAMOND binary database format (`.dmnd` extension).
+
+## Error handling
+
+In case the run is aborted or fails due to an error such as job time limit, you can run the recover
+workflow once on a head node like this:
+
+    diamond recover --parallel-tmpdir /path/to/shared/working/dir/
+
+After this, the run can be continued with the same call it was begun on the worker nodes. Computations
+will continue where they left off.
 
 # Parallel all-vs-all alignment
 
